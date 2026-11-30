@@ -1,0 +1,24 @@
+# Moodle configuration
+/config.php
+
+# Moodle data and uploaded content
+/moodledata/
+/data/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment secrets
+.env
+.env.*
