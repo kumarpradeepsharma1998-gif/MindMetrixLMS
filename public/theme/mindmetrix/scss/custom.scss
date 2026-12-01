@@ -1,0 +1,24 @@
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.navbar.fixed-top {
+    background-color: #0F172A;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, .12);
+}
+
+.navbar.fixed-top .navbar-brand,
+.navbar.fixed-top .nav-link,
+.navbar.fixed-top .navbar-toggler {
+    color: #F8FAFC;
+}
+
+.navbar.fixed-top .nav-link:hover,
+.navbar.fixed-top .nav-link:focus {
+    color: #93C5FD;
+}
+
+.card {
+    border-radius: .75rem;
+}
