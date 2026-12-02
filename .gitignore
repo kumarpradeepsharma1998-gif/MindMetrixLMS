@@ -1,5 +1,5 @@
 # Moodle configuration
-/config.php
+config.php
 
 # Moodle data and uploaded content
 /moodledata/
